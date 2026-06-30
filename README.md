@@ -47,4 +47,4 @@ python hangman.py
 
 ## Author
 
-Your Name
+Ramavath Supriya Bai
